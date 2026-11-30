@@ -1,8 +1,8 @@
-# QA Knowledge Assistant (RAG)
+﻿# QA Knowledge Assistant (RAG)
 
 Module 3 practical task: a RAG-based AI tool. It answers questions about software testing using only my own QA knowledge base and shows the sources for every answer.
 
-**Demo video:** VIDEO_LINK_HERE
+**Demo video:** https://www.loom.com/share/8b36118dd06e422291bbf24112e520eb
 
 ## Main idea
 
