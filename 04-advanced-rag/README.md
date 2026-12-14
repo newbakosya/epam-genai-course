@@ -4,7 +4,7 @@ Module 4 practical task: improve the RAG system from Module 3 (folder `03-rag`) 
 
 **Full report:** [REPORT.md](REPORT.md)
 
-**Demo video:** (the link will be added here)
+**Demo video:** (https://www.loom.com/share/78578dacb29a4847a71c39178227fe0b)
 
 ## What I did
 
