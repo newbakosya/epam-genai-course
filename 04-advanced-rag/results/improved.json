@@ -1,0 +1,1085 @@
+{
+  "label": "improved",
+  "params": {
+    "top_k": 4,
+    "max_distance": 0.75,
+    "candidates": 12,
+    "use_reranker": true,
+    "rewrite_query": true
+  },
+  "sets": {
+    "original": {
+      "summary": {
+        "en": {
+          "n": 24,
+          "hit@1": 0.75,
+          "hit@4": 0.9166666666666666,
+          "MRR": 0.8263888888888888,
+          "recall@12_before_filter": 1.0
+        },
+        "oos": {
+          "n": 3,
+          "rejected": 3
+        }
+      },
+      "rows": [
+        {
+          "question": "How can I split input values into groups so I don't test every single number?",
+          "type": "en",
+          "expected": "qa-01",
+          "found": [
+            "qa-01",
+            "qa-05",
+            "qa-05",
+            "qa-12"
+          ],
+          "rank": 1,
+          "best_distance": 0.676,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "If a field accepts values from 1 to 100, which values should I check at the edges?",
+          "type": "en",
+          "expected": "qa-02",
+          "found": [
+            "qa-02",
+            "qa-01",
+            "qa-02",
+            "qa-05"
+          ],
+          "rank": 1,
+          "best_distance": 0.606,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I test a feature where several business rules combine?",
+          "type": "en",
+          "expected": "qa-03",
+          "found": [
+            "qa-03",
+            "qa-03",
+            "qa-03",
+            "qa-22"
+          ],
+          "rank": 1,
+          "best_distance": 0.533,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I check that an order moves correctly between its statuses?",
+          "type": "en",
+          "expected": "qa-04",
+          "found": [
+            "qa-28",
+            "qa-28",
+            "qa-28",
+            "qa-28"
+          ],
+          "rank": null,
+          "best_distance": 0.564,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "There are too many parameter combinations. How do I cut the number of tests?",
+          "type": "en",
+          "expected": "qa-05",
+          "found": [
+            "qa-05",
+            "qa-05",
+            "qa-05",
+            "qa-05"
+          ],
+          "rank": 1,
+          "best_distance": 0.505,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "What should a defect report contain so a developer can reproduce it?",
+          "type": "en",
+          "expected": "qa-07",
+          "found": [
+            "qa-07",
+            "qa-10",
+            "qa-06",
+            "qa-08"
+          ],
+          "rank": 1,
+          "best_distance": 0.277,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Who decides how urgently a bug has to be fixed?",
+          "type": "en",
+          "expected": "qa-08",
+          "found": [
+            "qa-08",
+            "qa-10",
+            "qa-09",
+            "qa-07"
+          ],
+          "rank": 1,
+          "best_distance": 0.384,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "A bug happens only sometimes. How do I catch it?",
+          "type": "en",
+          "expected": "qa-09",
+          "found": [
+            "qa-09",
+            "qa-09",
+            "qa-09",
+            "qa-10"
+          ],
+          "rank": 1,
+          "best_distance": 0.468,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "When is a simple list of checks enough instead of detailed test cases?",
+          "type": "en",
+          "expected": "qa-11",
+          "found": [
+            "qa-11",
+            "qa-11",
+            "qa-12",
+            "qa-11"
+          ],
+          "rank": 1,
+          "best_distance": 0.25,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "What sections does a test plan need?",
+          "type": "en",
+          "expected": "qa-13",
+          "found": [
+            "qa-13",
+            "qa-13",
+            "qa-14",
+            "qa-13"
+          ],
+          "rank": 1,
+          "best_distance": 0.254,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "What quick check do we run right after a new build is deployed?",
+          "type": "en",
+          "expected": "qa-15",
+          "found": [
+            "qa-15",
+            "qa-22",
+            "qa-15",
+            "qa-15"
+          ],
+          "rank": 1,
+          "best_distance": 0.588,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "A developer fixed my bug. What exactly do I check now?",
+          "type": "en",
+          "expected": "qa-16",
+          "found": [
+            "qa-10",
+            "qa-07",
+            "qa-16",
+            "qa-10"
+          ],
+          "rank": 3,
+          "best_distance": 0.336,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Which HTTP methods can be repeated safely without side effects?",
+          "type": "en",
+          "expected": "qa-18",
+          "found": [
+            "qa-18",
+            "qa-18",
+            "qa-18",
+            "qa-19"
+          ],
+          "rank": 1,
+          "best_distance": 0.411,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "What is the difference between a 401 and a 403 response?",
+          "type": "en",
+          "expected": "qa-19",
+          "found": [
+            "qa-21",
+            "qa-19",
+            "qa-21",
+            "qa-19"
+          ],
+          "rank": 2,
+          "best_distance": 0.554,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I write assertions and use environment variables in Postman?",
+          "type": "en",
+          "expected": "qa-20",
+          "found": [
+            "qa-20",
+            "qa-20",
+            "qa-20",
+            "qa-20"
+          ],
+          "rank": 1,
+          "best_distance": 0.425,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I test an API call with missing fields or an expired token?",
+          "type": "en",
+          "expected": "qa-21",
+          "found": [
+            "qa-11",
+            "qa-21",
+            "qa-20",
+            "qa-21"
+          ],
+          "rank": 2,
+          "best_distance": 0.444,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How can I see failed network requests in the browser?",
+          "type": "en",
+          "expected": "qa-23",
+          "found": [
+            "qa-09",
+            "qa-23",
+            "qa-23",
+            "qa-19"
+          ],
+          "rank": 2,
+          "best_distance": 0.526,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I test what happens to the user session after logout?",
+          "type": "en",
+          "expected": "qa-25",
+          "found": [
+            "qa-25",
+            "qa-25",
+            "qa-25",
+            "qa-25"
+          ],
+          "rank": 1,
+          "best_distance": 0.37,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "What should I check when a phone call interrupts a mobile app?",
+          "type": "en",
+          "expected": "qa-26",
+          "found": [
+            "qa-26",
+            "qa-26",
+            "qa-26",
+            "qa-26"
+          ],
+          "rank": 1,
+          "best_distance": 0.549,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I test that a link opens the right screen inside the app?",
+          "type": "en",
+          "expected": "qa-27",
+          "found": [
+            "qa-27",
+            "qa-27",
+            "qa-27",
+            "qa-27"
+          ],
+          "rank": 1,
+          "best_distance": 0.541,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I test payment webhooks and status changes?",
+          "type": "en",
+          "expected": "qa-28",
+          "found": [
+            "qa-28",
+            "qa-28",
+            "qa-28",
+            "qa-28"
+          ],
+          "rank": 1,
+          "best_distance": 0.242,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How should amounts be rounded when converting between currencies?",
+          "type": "en",
+          "expected": "qa-30",
+          "found": [
+            "qa-30",
+            "qa-30",
+            "qa-30",
+            "qa-30"
+          ],
+          "rank": 1,
+          "best_distance": 0.312,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "How do I see the requests a mobile app sends to the server?",
+          "type": "en",
+          "expected": "qa-31",
+          "found": [
+            "qa-18",
+            "qa-19",
+            "qa-27",
+            "qa-26"
+          ],
+          "rank": null,
+          "best_distance": 0.584,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Which query do I use to check data in the database after a test?",
+          "type": "en",
+          "expected": "qa-32",
+          "found": [
+            "qa-32",
+            "qa-32",
+            "qa-32",
+            "qa-32"
+          ],
+          "rank": 1,
+          "best_distance": 0.385,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "What is the capital of France?",
+          "type": "oos",
+          "expected": "none",
+          "found": [],
+          "rank": null
+        },
+        {
+          "question": "Give me a recipe for plov.",
+          "type": "oos",
+          "expected": "none",
+          "found": [],
+          "rank": null
+        },
+        {
+          "question": "Who won the football World Cup in 2018?",
+          "type": "oos",
+          "expected": "none",
+          "found": [],
+          "rank": null
+        }
+      ]
+    },
+    "hard": {
+      "summary": {
+        "ru": {
+          "n": 32,
+          "hit@1": 0.96875,
+          "hit@4": 1.0,
+          "MRR": 0.984375,
+          "recall@12_before_filter": 1.0
+        },
+        "terse": {
+          "n": 14,
+          "hit@1": 0.8571428571428571,
+          "hit@4": 1.0,
+          "MRR": 0.9285714285714286,
+          "recall@12_before_filter": 1.0
+        },
+        "oos": {
+          "n": 4,
+          "rejected": 3
+        }
+      },
+      "rows": [
+        {
+          "question": "Что такое классы эквивалентности и как их выделять?",
+          "type": "ru",
+          "expected": "qa-01",
+          "found": [
+            "qa-01",
+            "qa-01",
+            "qa-14",
+            "qa-19"
+          ],
+          "rank": 1,
+          "best_distance": 0.375,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Какие значения проверять на границах допустимого диапазона?",
+          "type": "ru",
+          "expected": "qa-02",
+          "found": [
+            "qa-02",
+            "qa-02",
+            "qa-02",
+            "qa-02"
+          ],
+          "rank": 1,
+          "best_distance": 0.347,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как тестировать функцию, где результат зависит от сочетания нескольких условий?",
+          "type": "ru",
+          "expected": "qa-03",
+          "found": [
+            "qa-03",
+            "qa-03",
+            "qa-05",
+            "qa-03"
+          ],
+          "rank": 1,
+          "best_distance": 0.284,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверить переходы заказа между статусами?",
+          "type": "ru",
+          "expected": "qa-04",
+          "found": [
+            "qa-04",
+            "qa-28",
+            "qa-28",
+            "qa-04"
+          ],
+          "rank": 1,
+          "best_distance": 0.375,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Параметров слишком много, как сократить количество комбинаций в тестах?",
+          "type": "ru",
+          "expected": "qa-05",
+          "found": [
+            "qa-05",
+            "qa-05",
+            "qa-05",
+            "qa-03"
+          ],
+          "rank": 1,
+          "best_distance": 0.467,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как искать баги без готовых тест-кейсов, опираясь на опыт?",
+          "type": "ru",
+          "expected": "qa-06",
+          "found": [
+            "qa-06",
+            "qa-06",
+            "qa-06",
+            "qa-09"
+          ],
+          "rank": 1,
+          "best_distance": 0.304,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Что должно быть в баг-репорте, чтобы разработчик смог воспроизвести дефект?",
+          "type": "ru",
+          "expected": "qa-07",
+          "found": [
+            "qa-07",
+            "qa-07",
+            "qa-10",
+            "qa-10"
+          ],
+          "rank": 1,
+          "best_distance": 0.188,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Чем отличается серьёзность бага от приоритета?",
+          "type": "ru",
+          "expected": "qa-08",
+          "found": [
+            "qa-08",
+            "qa-08",
+            "qa-08",
+            "qa-16"
+          ],
+          "rank": 1,
+          "best_distance": 0.228,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Баг воспроизводится не всегда, как его поймать?",
+          "type": "ru",
+          "expected": "qa-09",
+          "found": [
+            "qa-09",
+            "qa-09",
+            "qa-09",
+            "qa-10"
+          ],
+          "rank": 1,
+          "best_distance": 0.259,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Какие статусы проходит баг от создания до закрытия?",
+          "type": "ru",
+          "expected": "qa-10",
+          "found": [
+            "qa-10",
+            "qa-10",
+            "qa-10",
+            "qa-09"
+          ],
+          "rank": 1,
+          "best_distance": 0.252,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Когда хватит чеклиста, а когда нужны подробные тест-кейсы?",
+          "type": "ru",
+          "expected": "qa-11",
+          "found": [
+            "qa-11",
+            "qa-11",
+            "qa-11",
+            "qa-12"
+          ],
+          "rank": 1,
+          "best_distance": 0.149,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как писать понятные тест-кейсы: шаги и ожидаемый результат?",
+          "type": "ru",
+          "expected": "qa-12",
+          "found": [
+            "qa-12",
+            "qa-12",
+            "qa-11",
+            "qa-11"
+          ],
+          "rank": 1,
+          "best_distance": 0.345,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Из каких разделов состоит тест-план?",
+          "type": "ru",
+          "expected": "qa-13",
+          "found": [
+            "qa-13",
+            "qa-13",
+            "qa-14",
+            "qa-13"
+          ],
+          "rank": 1,
+          "best_distance": 0.305,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Чем модульное тестирование отличается от интеграционного и системного?",
+          "type": "ru",
+          "expected": "qa-14",
+          "found": [
+            "qa-14",
+            "qa-14",
+            "qa-14",
+            "qa-16"
+          ],
+          "rank": 1,
+          "best_distance": 0.324,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Какую быструю проверку запускать сразу после выкладки новой сборки?",
+          "type": "ru",
+          "expected": "qa-15",
+          "found": [
+            "qa-15",
+            "qa-22",
+            "qa-15",
+            "qa-16"
+          ],
+          "rank": 1,
+          "best_distance": 0.526,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Разработчик исправил баг, что именно мне проверять дальше?",
+          "type": "ru",
+          "expected": "qa-16",
+          "found": [
+            "qa-16",
+            "qa-16",
+            "qa-15",
+            "qa-16"
+          ],
+          "rank": 1,
+          "best_distance": 0.306,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Что значит shift-left и как тестировщик участвует в спринте?",
+          "type": "ru",
+          "expected": "qa-17",
+          "found": [
+            "qa-17",
+            "qa-17",
+            "qa-17",
+            "qa-11"
+          ],
+          "rank": 1,
+          "best_distance": 0.32,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Какие HTTP-методы можно безопасно повторять без побочных эффектов?",
+          "type": "ru",
+          "expected": "qa-18",
+          "found": [
+            "qa-18",
+            "qa-18",
+            "qa-18",
+            "qa-29"
+          ],
+          "rank": 1,
+          "best_distance": 0.281,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Чем ответ 401 отличается от 403?",
+          "type": "ru",
+          "expected": "qa-19",
+          "found": [
+            "qa-21",
+            "qa-19",
+            "qa-19",
+            "qa-21"
+          ],
+          "rank": 2,
+          "best_distance": 0.44,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как в Postman писать проверки и пользоваться переменными окружения?",
+          "type": "ru",
+          "expected": "qa-20",
+          "found": [
+            "qa-20",
+            "qa-20",
+            "qa-20",
+            "qa-20"
+          ],
+          "rank": 1,
+          "best_distance": 0.292,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверить API на пустые обязательные поля и просроченный токен?",
+          "type": "ru",
+          "expected": "qa-21",
+          "found": [
+            "qa-21",
+            "qa-11",
+            "qa-20",
+            "qa-20"
+          ],
+          "rank": 1,
+          "best_distance": 0.436,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверить, что структура JSON-ответа соответствует контракту?",
+          "type": "ru",
+          "expected": "qa-22",
+          "found": [
+            "qa-22",
+            "qa-22",
+            "qa-22",
+            "qa-22"
+          ],
+          "rank": 1,
+          "best_distance": 0.353,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как увидеть упавшие сетевые запросы в браузере?",
+          "type": "ru",
+          "expected": "qa-23",
+          "found": [
+            "qa-23",
+            "qa-19",
+            "qa-19",
+            "qa-09"
+          ],
+          "rank": 1,
+          "best_distance": 0.506,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверять вёрстку в разных браузерах и на разных размерах экрана?",
+          "type": "ru",
+          "expected": "qa-24",
+          "found": [
+            "qa-24",
+            "qa-23",
+            "qa-24",
+            "qa-24"
+          ],
+          "rank": 1,
+          "best_distance": 0.207,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Что проверить с сессией пользователя после выхода из аккаунта?",
+          "type": "ru",
+          "expected": "qa-25",
+          "found": [
+            "qa-25",
+            "qa-25",
+            "qa-25",
+            "qa-25"
+          ],
+          "rank": 1,
+          "best_distance": 0.341,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Что проверять в мобильном приложении при входящем звонке?",
+          "type": "ru",
+          "expected": "qa-26",
+          "found": [
+            "qa-26",
+            "qa-26",
+            "qa-26",
+            "qa-26"
+          ],
+          "rank": 1,
+          "best_distance": 0.411,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверить, что пуш-уведомление открывает нужный экран приложения?",
+          "type": "ru",
+          "expected": "qa-27",
+          "found": [
+            "qa-27",
+            "qa-27",
+            "qa-27",
+            "qa-27"
+          ],
+          "rank": 1,
+          "best_distance": 0.372,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как тестировать статусы платежа и уведомления от платёжной системы?",
+          "type": "ru",
+          "expected": "qa-28",
+          "found": [
+            "qa-28",
+            "qa-28",
+            "qa-28",
+            "qa-28"
+          ],
+          "rank": 1,
+          "best_distance": 0.248,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверить, что повторный запрос на оплату не создаст второй платёж?",
+          "type": "ru",
+          "expected": "qa-29",
+          "found": [
+            "qa-29",
+            "qa-29",
+            "qa-06",
+            "qa-18"
+          ],
+          "rank": 1,
+          "best_distance": 0.398,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как проверять округление сумм при конвертации валют?",
+          "type": "ru",
+          "expected": "qa-30",
+          "found": [
+            "qa-30",
+            "qa-15",
+            "qa-30",
+            "qa-30"
+          ],
+          "rank": 1,
+          "best_distance": 0.173,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Как посмотреть, какие запросы мобильное приложение отправляет на сервер?",
+          "type": "ru",
+          "expected": "qa-31",
+          "found": [
+            "qa-31",
+            "qa-31",
+            "qa-23",
+            "qa-31"
+          ],
+          "rank": 1,
+          "best_distance": 0.536,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Какой запрос выполнить, чтобы проверить данные в базе после теста?",
+          "type": "ru",
+          "expected": "qa-32",
+          "found": [
+            "qa-32",
+            "qa-32",
+            "qa-12",
+            "qa-32"
+          ],
+          "rank": 1,
+          "best_distance": 0.487,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "BVA границы значений",
+          "type": "terse",
+          "expected": "qa-02",
+          "found": [
+            "qa-02",
+            "qa-02",
+            "qa-02",
+            "qa-02"
+          ],
+          "rank": 1,
+          "best_distance": 0.29,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "таблица решений",
+          "type": "terse",
+          "expected": "qa-03",
+          "found": [
+            "qa-03",
+            "qa-03",
+            "qa-03",
+            "qa-11"
+          ],
+          "rank": 1,
+          "best_distance": 0.247,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "pairwise",
+          "type": "terse",
+          "expected": "qa-05",
+          "found": [
+            "qa-05",
+            "qa-05",
+            "qa-05",
+            "qa-05"
+          ],
+          "rank": 1,
+          "best_distance": 0.138,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "severity priority",
+          "type": "terse",
+          "expected": "qa-08",
+          "found": [
+            "qa-08",
+            "qa-08",
+            "qa-08",
+            "qa-08"
+          ],
+          "rank": 1,
+          "best_distance": 0.218,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "smoke vs regression",
+          "type": "terse",
+          "expected": "qa-15",
+          "found": [
+            "qa-15",
+            "qa-15",
+            "qa-16",
+            "qa-15"
+          ],
+          "rank": 1,
+          "best_distance": 0.294,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "401 403",
+          "type": "terse",
+          "expected": "qa-19",
+          "found": [
+            "qa-21",
+            "qa-19",
+            "qa-19",
+            "qa-21"
+          ],
+          "rank": 2,
+          "best_distance": 0.371,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "идемпотентность PUT DELETE",
+          "type": "terse",
+          "expected": "qa-18",
+          "found": [
+            "qa-20",
+            "qa-18",
+            "qa-18",
+            "qa-18"
+          ],
+          "rank": 2,
+          "best_distance": 0.301,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "postman assert env",
+          "type": "terse",
+          "expected": "qa-20",
+          "found": [
+            "qa-20",
+            "qa-20",
+            "qa-20",
+            "qa-20"
+          ],
+          "rank": 1,
+          "best_distance": 0.408,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "charles proxy",
+          "type": "terse",
+          "expected": "qa-31",
+          "found": [
+            "qa-31",
+            "qa-31",
+            "qa-31",
+            "qa-31"
+          ],
+          "rank": 1,
+          "best_distance": 0.204,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "deeplink push",
+          "type": "terse",
+          "expected": "qa-27",
+          "found": [
+            "qa-27",
+            "qa-27",
+            "qa-27",
+            "qa-27"
+          ],
+          "rank": 1,
+          "best_distance": 0.188,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "webhook статусы платежа",
+          "type": "terse",
+          "expected": "qa-28",
+          "found": [
+            "qa-28",
+            "qa-28",
+            "qa-28",
+            "qa-28"
+          ],
+          "rank": 1,
+          "best_distance": 0.293,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "sql select после теста",
+          "type": "terse",
+          "expected": "qa-32",
+          "found": [
+            "qa-32",
+            "qa-32",
+            "qa-32",
+            "qa-12"
+          ],
+          "rank": 1,
+          "best_distance": 0.564,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "devtools network failed",
+          "type": "terse",
+          "expected": "qa-23",
+          "found": [
+            "qa-23",
+            "qa-23",
+            "qa-09",
+            "qa-23"
+          ],
+          "rank": 1,
+          "best_distance": 0.492,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "flaky баг воспроизвести",
+          "type": "terse",
+          "expected": "qa-09",
+          "found": [
+            "qa-09",
+            "qa-09",
+            "qa-09",
+            "qa-10"
+          ],
+          "rank": 1,
+          "best_distance": 0.264,
+          "expected_in_candidates": true
+        },
+        {
+          "question": "Какая столица Франции?",
+          "type": "oos",
+          "expected": "none",
+          "found": [],
+          "rank": null
+        },
+        {
+          "question": "Как приготовить плов?",
+          "type": "oos",
+          "expected": "none",
+          "found": [],
+          "rank": null
+        },
+        {
+          "question": "Кто выиграл чемпионат мира по футболу в 2018 году?",
+          "type": "oos",
+          "expected": "none",
+          "found": [],
+          "rank": null
+        },
+        {
+          "question": "Как настроить кластер Kubernetes?",
+          "type": "oos",
+          "expected": "none",
+          "found": [
+            "qa-20",
+            "qa-13"
+          ],
+          "rank": null
+        }
+      ]
+    }
+  }
+}
