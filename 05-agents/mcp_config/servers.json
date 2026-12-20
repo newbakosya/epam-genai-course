@@ -1,0 +1,10 @@
+{
+  "weather": {
+    "script": "mcp_servers/weather_server.py",
+    "pass_env": []
+  },
+  "news": {
+    "script": "mcp_servers/news_server.py",
+    "pass_env": ["GNEWS_API_KEY"]
+  }
+}
